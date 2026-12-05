@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="426" viewBox="0 0 680 426" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs><marker id="mE8833A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#E8833A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="m534AB7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#534AB7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="680" height="426" fill="#FFFFFF"/>
+<text x="30" y="28" font-size="15" font-weight="600" fill="#2C2C2A">시나리오 1 · 폰 Claude로 정리할 때</text>
+<text x="650" y="28" text-anchor="end" font-size="13" fill="#5F5E5A" letter-spacing="2">○ ● ○ ○ ○  2/5</text>
+<rect x="30" y="58" width="200" height="268" rx="32" fill="#FAFAF8" stroke="#2C2C2A" stroke-width="2.5"/>
+<rect x="100" y="66" width="60" height="14" rx="7" fill="#2C2C2A"/>
+<text x="130" y="100" text-anchor="middle" font-size="14" font-weight="600" fill="#444441">아이폰</text>
+<rect x="100" y="316" width="60" height="4" rx="2" fill="#2C2C2A"/>
+<rect x="450" y="62" width="200" height="262" rx="12" fill="#2C2C2A"/>
+<rect x="456" y="68" width="188" height="250" rx="6" fill="#FAFAF8"/>
+<circle cx="550" cy="65" r="1.6" fill="#888780"/>
+<text x="550" y="92" text-anchor="middle" font-size="14" font-weight="600" fill="#444441">맥북</text>
+<rect x="430" y="324" width="240" height="8" rx="3" fill="#B4B2A9"/>
+<rect x="525" y="324" width="50" height="3" rx="1.5" fill="#888780"/>
+<g opacity="0.18"><rect x="50" y="114" width="160" height="56" rx="8" fill="#FDE8D7" stroke="#E8833A" stroke-width="0.8"/><text x="130.0" y="137" text-anchor="middle" font-size="14" font-weight="600" fill="#7A3B0C">Claude 앱 (Code)</text><text x="130.0" y="157" text-anchor="middle" font-size="12" fill="#A8521A">노트 고치고 push</text></g>
+<g opacity="0.18"><rect x="50" y="244" width="160" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/><text x="130.0" y="267" text-anchor="middle" font-size="14" font-weight="600" fill="#3C3489">폰 옵시디언</text><text x="130.0" y="287" text-anchor="middle" font-size="12" fill="#534AB7">Obsidian Git 타이머</text></g>
+<g opacity="1"><rect x="250" y="174" width="180" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.6"/><text x="340.0" y="197" text-anchor="middle" font-size="14" font-weight="600" fill="#2C2C2A">GitHub (원본)</text><text x="340.0" y="217" text-anchor="middle" font-size="12" fill="#5F5E5A">저장만 함, 알림 없음</text></g>
+<g opacity="0.18"><rect x="470" y="114" width="160" height="56" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="0.8" stroke-dasharray="4 3"/><text x="550.0" y="137" text-anchor="middle" font-size="14" font-weight="600" fill="#444441">Private</text><text x="550.0" y="157" text-anchor="middle" font-size="12" fill="#5F5E5A">맥에만, 깃 제외</text></g>
+<g opacity="0.18"><rect x="470" y="244" width="160" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/><text x="550.0" y="267" text-anchor="middle" font-size="14" font-weight="600" fill="#3C3489">맥 옵시디언</text><text x="550.0" y="287" text-anchor="middle" font-size="12" fill="#534AB7">Obsidian Git 타이머</text></g>
+<path d="M 210 142 L 300 142 L 300 170" fill="none" stroke="#E8833A" stroke-width="1.2" opacity="0.15" marker-end="url(#mE8833A)"/>
+<path d="M 295 230 L 295 262 L 214 262" fill="none" stroke="#534AB7" stroke-width="1.2" opacity="0.15" marker-end="url(#m534AB7)"/>
+<path d="M 210 284 L 315 284 L 315 234" fill="none" stroke="#534AB7" stroke-width="1.2" opacity="0.15" marker-end="url(#m534AB7)"/>
+<path d="M 385 230 L 385 262 L 466 262" fill="none" stroke="#534AB7" stroke-width="1.2" opacity="0.15" marker-end="url(#m534AB7)"/>
+<path d="M 470 284 L 365 284 L 365 234" fill="none" stroke="#534AB7" stroke-width="1.2" opacity="0.15" marker-end="url(#m534AB7)"/>
+<rect x="30" y="352" width="620" height="62" rx="8" fill="#FAFAF8" stroke="#E5E3DC"/>
+<text x="340" y="376" text-anchor="middle" font-size="14" fill="#2C2C2A">GitHub에 새 버전이 저장돼요.</text>
+<text x="340" y="398" text-anchor="middle" font-size="14" fill="#2C2C2A">GitHub는 폰이나 맥에 '바뀌었어'라고 알려주지 않아요</text>
+</svg>

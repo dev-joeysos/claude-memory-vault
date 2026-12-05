@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="568" viewBox="0 0 680 568" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect width="680" height="568" fill="#FFFFFF"/>
+<path d="M70 48.0 V496.0" stroke="#D3D1C7" stroke-width="2"/>
+<rect x="110" y="22.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="48.0" r="22" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2"/>
+<rect x="60" y="40.0" width="20" height="13" rx="2" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M57 56.0 H83" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 43.0 V47.0 M70 50.0 V50.2" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="43.0" font-size="14" font-weight="600" fill="#2C2C2A">1. 문제</text>
+<text x="126" y="63.0" font-size="12.5" fill="#5F5E5A">맥북을 열어야만 Claude로 노트를 정리할 수 있었습니다</text>
+<rect x="110" y="86.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="112.0" r="22" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2"/>
+<path d="M61 119.0 H78 a5 5 0 0 0 0-10 a7 7 0 0 0-13-2 a5 5 0 0 0-4 12 z" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 116.0 V109.0 M67 112.0 L70 109.0 L73 112.0" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="107.0" font-size="14" font-weight="600" fill="#2C2C2A">2. 방향</text>
+<text x="126" y="127.0" font-size="12.5" fill="#5F5E5A">vault를 GitHub 비공개 저장소에 올리고, 폰 Claude가 직접 고치게 했습니다</text>
+<rect x="110" y="150.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="176.0" r="22" fill="#FDE8D7" stroke="#E8833A" stroke-width="1.2"/>
+<path d="M66 166.0 H74 M67 166.0 V173.0 L61 184.0 H79 L73 173.0 V166.0" fill="none" stroke="#E8833A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 179.0 H76" fill="none" stroke="#E8833A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="171.0" font-size="14" font-weight="600" fill="#2C2C2A">3. 테스트</text>
+<text x="126" y="191.0" font-size="12.5" fill="#5F5E5A">복제본으로 폰 Claude → 맥 옵시디언 반영을 먼저 확인했습니다</text>
+<rect x="110" y="214.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="240.0" r="22" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2"/>
+<path d="M70 230.0 L80 235.0 V246.0 L70 251.0 L60 246.0 V235.0 Z M60 235.0 L70 240.0 L80 235.0 M70 240.0 V251.0" fill="none" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="235.0" font-size="14" font-weight="600" fill="#2C2C2A">4. 이사</text>
+<text x="126" y="255.0" font-size="12.5" fill="#5F5E5A">전체 백업 후 ~/obsidian-vault로 옮기고, Private은 Git에서 뺐습니다</text>
+<rect x="110" y="278.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="304.0" r="22" fill="#FDE8D7" stroke="#E8833A" stroke-width="1.2"/>
+<path d="M62 293.0 H74 L78 297.0 V315.0 H62 Z" fill="none" stroke="#E8833A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 301.0 H74 M66 306.0 H74 M66 311.0 H71" fill="none" stroke="#E8833A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="299.0" font-size="14" font-weight="600" fill="#2C2C2A">5. 규칙</text>
+<text x="126" y="319.0" font-size="12.5" fill="#5F5E5A">CLAUDE.md에 "브랜치·PR 없이 main에 바로 올리기"를 넣었습니다</text>
+<rect x="110" y="342.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="368.0" r="22" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+<rect x="63" y="356.0" width="14" height="24" rx="3" fill="none" stroke="#534AB7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M68 376.0 H72" fill="none" stroke="#534AB7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="363.0" font-size="14" font-weight="600" fill="#2C2C2A">6. 맥 없이</text>
+<text x="126" y="383.0" font-size="12.5" fill="#5F5E5A">폰 옵시디언에도 Git 플러그인과 전용 토큰을 넣었습니다</text>
+<rect x="110" y="406.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="432.0" r="22" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+<circle cx="70" cy="432.0" r="10" fill="none" stroke="#534AB7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M65 432.0 L69 436.0 L75 428.0" fill="none" stroke="#534AB7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="427.0" font-size="14" font-weight="600" fill="#2C2C2A">7. 확인</text>
+<text x="126" y="447.0" font-size="12.5" fill="#5F5E5A">받아오기 · 올리기(수동·자동) 테스트를 모두 통과했습니다</text>
+<rect x="110" y="470.0" width="540" height="52" rx="10" fill="#FAFAF8" stroke="#E5E3DC"/>
+<circle cx="70" cy="496.0" r="22" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+<rect x="63" y="484.0" width="14" height="24" rx="3" fill="none" stroke="#534AB7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 490.0 V500.0 M67 497.0 L70 500.0 L73 497.0" fill="none" stroke="#534AB7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="491.0" font-size="14" font-weight="600" fill="#2C2C2A">8. 편하게</text>
+<text x="126" y="511.0" font-size="12.5" fill="#5F5E5A">화면 당겨 내리기로 바로 동기화, 자동 올리기는 2분으로 줄였습니다</text>
+<text x="340" y="550" text-anchor="middle" font-size="12" fill="#5F5E5A">회색 = 저장소·이사 · 주황 = Claude 쪽 · 보라 = 옵시디언 쪽</text>
+</svg>

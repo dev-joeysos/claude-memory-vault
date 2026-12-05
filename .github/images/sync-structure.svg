@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="512" viewBox="0 0 680 512" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+  <defs>
+    <marker id="aGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#E8833A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="aPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#534AB7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="512" fill="#FFFFFF"/>
+
+  <rect x="230" y="30" width="220" height="60" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.8"/>
+  <text x="340" y="55" text-anchor="middle" font-size="14" font-weight="600" fill="#2C2C2A">GitHub (원본)</text>
+  <text x="340" y="76" text-anchor="middle" font-size="12" fill="#5F5E5A">저장만 함 · 알림 안 보냄</text>
+
+  <rect x="20" y="118" width="300" height="362" rx="40" fill="#FAFAF8" stroke="#2C2C2A" stroke-width="2.5"/>
+  <rect x="135" y="128" width="70" height="18" rx="9" fill="#2C2C2A"/>
+  <text x="36" y="163" font-size="14" font-weight="600" fill="#444441">아이폰</text>
+  <rect x="130" y="466" width="80" height="4" rx="2" fill="#2C2C2A"/>
+  <rect x="360" y="124" width="300" height="338" rx="14" fill="#2C2C2A"/>
+  <rect x="368" y="132" width="284" height="322" rx="8" fill="#FAFAF8"/>
+  <circle cx="510" cy="128" r="2" fill="#888780"/>
+  <text x="376" y="163" font-size="14" font-weight="600" fill="#444441">맥북</text>
+  <rect x="346" y="462" width="328" height="10" rx="4" fill="#B4B2A9"/>
+  <rect x="480" y="462" width="60" height="4" rx="2" fill="#888780"/>
+
+  <rect x="40" y="172" width="260" height="50" rx="8" fill="#FDE8D7" stroke="#E8833A" stroke-width="0.8"/>
+  <text x="170" y="192" text-anchor="middle" font-size="14" font-weight="600" fill="#7A3B0C">Claude 앱 (Code)</text>
+  <text x="170" y="211" text-anchor="middle" font-size="12" fill="#A8521A">고친 뒤 바로 push</text>
+
+  <rect x="40" y="240" width="260" height="204" rx="12" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+  <text x="56" y="265" font-size="14" font-weight="600" fill="#3C3489">폰 옵시디언</text>
+  <rect x="56" y="278" width="228" height="112" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="0.8"/>
+  <text x="170" y="302" text-anchor="middle" font-size="14" font-weight="600" fill="#3C3489">Obsidian Git 플러그인</text>
+  <text x="170" y="328" text-anchor="middle" font-size="12" fill="#534AB7">앱 열 때 → GitHub 확인</text>
+  <text x="170" y="350" text-anchor="middle" font-size="12" fill="#534AB7">5분마다 → GitHub 확인</text>
+  <text x="170" y="372" text-anchor="middle" font-size="12" fill="#534AB7">수정 멈추고 2분 → 올리기</text>
+  <text x="170" y="424" text-anchor="middle" font-size="12" fill="#534AB7">화면에 떠 있을 때만 타이머 작동</text>
+
+  <rect x="380" y="172" width="260" height="50" rx="8" fill="#FFFFFF" stroke="#888780" stroke-width="0.8" stroke-dasharray="4 3"/>
+  <text x="510" y="192" text-anchor="middle" font-size="14" font-weight="600" fill="#444441">Private</text>
+  <text x="510" y="211" text-anchor="middle" font-size="12" fill="#5F5E5A">맥에만 있음 · 깃 제외</text>
+
+  <rect x="380" y="240" width="260" height="204" rx="12" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+  <text x="396" y="265" font-size="14" font-weight="600" fill="#3C3489">맥 옵시디언</text>
+  <rect x="396" y="278" width="228" height="112" rx="8" fill="#FFFFFF" stroke="#7F77DD" stroke-width="0.8"/>
+  <text x="510" y="302" text-anchor="middle" font-size="14" font-weight="600" fill="#3C3489">Obsidian Git 플러그인</text>
+  <text x="510" y="328" text-anchor="middle" font-size="12" fill="#534AB7">켤 때 → GitHub 확인</text>
+  <text x="510" y="350" text-anchor="middle" font-size="12" fill="#534AB7">5분마다 → GitHub 확인</text>
+  <text x="510" y="372" text-anchor="middle" font-size="12" fill="#534AB7">수정 멈추고 2분 → 올리기</text>
+  <text x="510" y="424" text-anchor="middle" font-size="12" fill="#534AB7">켜져 있으면 계속 작동</text>
+
+  <path d="M170 170 L170 60 L226 60" fill="none" stroke="#E8833A" stroke-width="1.5" marker-end="url(#aGray)"/>
+  <path d="M330 94 L330 334 L288 334" fill="none" stroke="#534AB7" stroke-width="1.5" marker-start="url(#aPurple)" marker-end="url(#aPurple)"/>
+  <path d="M350 94 L350 334 L392 334" fill="none" stroke="#534AB7" stroke-width="1.5" marker-start="url(#aPurple)" marker-end="url(#aPurple)"/>
+
+  <text x="340" y="498" text-anchor="middle" font-size="12" fill="#5F5E5A">주황 선 = Claude가 바로 올림 · 보라 선 = 플러그인이 타이머로 GitHub에 가서 받아오고 올림</text>
+</svg>
