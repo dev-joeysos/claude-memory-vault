@@ -88,63 +88,75 @@
 
 ## 🛠️ 초기 구성 방법
 
-**준비물:** GitHub 계정 · 맥(처음 설정용) · 아이폰 · Obsidian(맥·아이폰) · Claude 앱(Claude Code를 쓸 수 있는 요금제)
+**준비물:** GitHub 계정 · 맥 (처음 한 번만) · 아이폰 · Obsidian (맥·아이폰) · Claude 앱 (Claude Code를 쓸 수 있는 요금제)
+
+| 단계 | 어디서 | 할 일 |
+|:-:|---|---|
+| 1 | GitHub | 이 템플릿으로 **내 비공개 저장소** 만들기 |
+| 2 | 맥 | 저장소를 받아 옵시디언으로 열고 **Git 플러그인** 켜기 |
+| 3 | GitHub | 폰 옵시디언용 **토큰** 만들기 |
+| 4 | 아이폰 | 폰 옵시디언에 저장소 받기 |
+| 5 | Claude 앱 | 저장소 연결하고 **테스트** |
 
 <details>
-<summary><b>1. 내 저장소 만들기 (꼭 비공개로)</b></summary>
+<summary><b>1단계 · 내 비공개 저장소 만들기</b></summary>
 
-1. 이 저장소 오른쪽 위 **Use this template → Create a new repository**를 누릅니다.
-2. 이름을 정하고 **Private**을 선택합니다. 사람들 이야기가 들어가므로 **절대 Public으로 만들지 않습니다.**
+1. 이 저장소 오른쪽 위 **Use this template → Create a new repository**
+2. 이름을 정하고 **Private** 선택
+
+> 사람들 이야기가 들어가므로 **절대 Public으로 만들지 않습니다.**
 
 </details>
 
 <details>
-<summary><b>2. 맥에 받아서 옵시디언으로 열기</b></summary>
+<summary><b>2단계 · 맥 옵시디언 연결</b></summary>
 
-1. 터미널에서 받습니다. (`내아이디/내저장소`는 바꿔서)
+1. 터미널에서 받기 (`내아이디/내저장소`는 바꿔서)
    ```bash
    git clone https://github.com/내아이디/내저장소.git ~/memory-vault
    ```
-2. 맥 옵시디언 → **다른 보관함 열기 → 폴더를 보관함으로 열기** → `~/memory-vault`
-3. 설정 → 커뮤니티 플러그인 → **제한 모드 끄기** → 탐색에서 **Git**(Vinzent03) 설치 후 활성화
-   - 자동 받아오기(5분마다), 자동 올리기(고친 뒤 2분) 설정은 이미 들어 있습니다.
-   - Git 오류가 나면 설정 → Git → Advanced → Custom Git binary path에 `/opt/homebrew/bin/git` (Homebrew로 설치한 git)을 넣습니다.
-4. `CLAUDE.md`의 "나는 누구인가"와 `People/나.md`를 내 정보로 바꾸고, 샘플 노트를 지웁니다.
+2. 옵시디언 → **폴더를 보관함으로 열기** → `~/memory-vault`
+3. 설정 → 커뮤니티 플러그인 → 제한 모드 끄기 → **Git** (Vinzent03) 설치 · 활성화
+4. `CLAUDE.md`의 "나는 누구인가"와 `People/나.md`를 내 정보로 바꾸고, 샘플 노트 삭제
+
+> 동기화 설정(5분마다 받기 · 고친 뒤 2분 올리기)은 이미 들어 있습니다.
+> Git 오류가 나면 설정 → Git → Advanced → Custom Git binary path에 `/opt/homebrew/bin/git`을 넣습니다.
 
 </details>
 
 <details>
-<summary><b>3. 폰 옵시디언 전용 GitHub 토큰 만들기</b></summary>
+<summary><b>3단계 · 폰용 GitHub 토큰 만들기</b></summary>
 
 1. GitHub → Settings → Developer settings → **Fine-grained tokens → Generate new token**
-2. Repository access: **Only select repositories** → 내 저장소 하나만 선택
-3. Permissions → Repository permissions → **Contents: Read and write**
-4. 만든 토큰은 다음 단계에서 한 번만 입력합니다. 메신저나 메모에 남기지 않습니다.
+2. Repository access → **Only select repositories** → 내 저장소 하나만
+3. Repository permissions → **Contents: Read and write**
+
+> 토큰은 다음 단계에서 한 번만 입력합니다. 메신저나 메모에 남기지 않습니다.
 
 </details>
 
 <details>
-<summary><b>4. 폰 옵시디언 연결하기</b></summary>
+<summary><b>4단계 · 폰 옵시디언 연결</b></summary>
 
-1. 아이폰 옵시디언 → 새 보관함 만들기 (**iCloud에 저장 끄기**, 기기 저장소 사용)
-2. 설정 → 커뮤니티 플러그인 → 제한 모드 끄기 → **Git** 설치 후 활성화
-3. 명령 팔레트(화면을 아래로 당기기) → **Git: Clone an existing remote repo**
-   - URL: `https://github.com/내아이디/내저장소.git`
-   - 아이디와 3단계의 토큰을 입력합니다.
-4. 받기가 끝나면 앱을 완전히 껐다가 다시 켭니다.
-5. 설정 → Git → **Identity**에서 아이디와 토큰(키체인 이름 `github`), 작성자 이름(예: `iphone`)을 확인합니다. 받으면서 설정이 바뀌었으면 여기서 다시 넣습니다.
-6. 이제 노트 화면을 **아래로 당기면** 바로 동기화됩니다. (이 저장소 설정에 들어 있음)
+1. 옵시디언 → 새 보관함 만들기 (**iCloud 저장 끄기**)
+2. 설정 → 커뮤니티 플러그인 → 제한 모드 끄기 → **Git** 설치 · 활성화
+3. 화면을 아래로 당겨 명령 팔레트 → **Git: Clone an existing remote repo** → 저장소 주소, 아이디, 토큰 입력
+4. 받기가 끝나면 앱을 완전히 껐다가 다시 켜기
+
+> 로그인이 풀리면 설정 → Git → **Identity**에서 아이디와 토큰을 다시 넣습니다.
+> 이후로는 노트 화면을 **아래로 당기면** 바로 동기화됩니다.
 
 </details>
 
 <details>
-<summary><b>5. 폰 Claude 앱 연결하기</b></summary>
+<summary><b>5단계 · Claude 앱 연결하고 테스트</b></summary>
 
-1. claude.ai → 설정에서 **GitHub 연결** → Claude GitHub 앱이 **내 저장소만** 볼 수 있게 허용합니다.
-2. Claude 앱 → **Code** → 새 세션 → 저장소로 내 저장소(`main`)를 선택합니다.
-3. 테스트로 보내 봅니다: `금일 정보 업데이트: 도윤이 요즘 테니스 배움`
-4. GitHub에 커밋이 올라오고, 폰 옵시디언에서 당겨 내리면 바뀐 노트가 보이면 끝입니다.
-   - Claude가 브랜치·PR 없이 `main`에 바로 올리는 것은 `CLAUDE.md`의 "동기화 · 폰(클라우드) 세션 규칙" 덕분입니다.
+1. claude.ai 설정에서 **GitHub 연결** → 내 저장소만 허용
+2. Claude 앱 → **Code** → 새 세션 → 내 저장소 (`main`) 선택
+3. `금일 정보 업데이트: 도윤이 요즘 테니스 배움` 보내기
+4. 폰 옵시디언에서 당겨 내렸을 때 노트가 바뀌어 있으면 완료
+
+> Claude가 브랜치·PR 없이 `main`에 바로 올리는 건 `CLAUDE.md`의 동기화 규칙 덕분입니다.
 
 </details>
 
